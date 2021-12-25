@@ -1,5 +1,6 @@
 # 例
 {module:[{layer:[{node:[{weight:[float list],bias:float},{...}]},{...}]},{...}]}
+
 てきとうです
 
 
