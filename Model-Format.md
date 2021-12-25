@@ -1,5 +1,5 @@
 # 例
-{module:[{layer:[{node:[{weight:[float list],bias:float},{...}]},{...}]},{...}]}
+{module:[{activation:"relu",layer:[{node:[{weight:[float list],bias:float},{...}]},{...}]},{...}]}
 
 てきとうです
 
@@ -7,7 +7,7 @@
 
 Path Formatだと
 
-hidden.layer[0].node[0].weight[0]
+module[0].layer[0].node[0].weight[0]
 
 ってなる
 
@@ -17,3 +17,4 @@ hidden.layer[0].node[0].weight[0]
     - node(compound list)
       - weight(float list)
       - bias(float)
+  - activation(string)
