@@ -1,6 +1,5 @@
 # 例
-{hidden:{layer:[{node:[{weight:[float list],bias:float},{...}],[...]},{...}]}}
-
+{module:[{layer:[{node:[{weight:[float list],bias:float},{...}]},{...}]},{...}]}
 てきとうです
 
 
@@ -12,7 +11,7 @@ hidden.layer[0].node[0].weight[0]
 ってなる
 
 # ばん
-- hidden(compound)
+- module(compound list)
   - layer(compound list)
     - node(compound list)
       - weight(float list)
