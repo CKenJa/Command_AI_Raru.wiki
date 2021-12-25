@@ -1,3 +1,4 @@
 # 例
-{input:[{weight:[],},{...}],hidden:[layer:{[...],[...]}],output:[...]}
+{hidden:[{weight:[float list],bias:float},{...}]}
+
 てきとうです
