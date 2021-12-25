@@ -15,6 +15,6 @@ module[0].layer[0].node[0].weight[0]
 - module(compound list)
   - layer(compound list)
     - node(compound list)
-      - weight(float list)
-      - bias(float)
+      - weight(double list)
+      - bias(double)
   - activation(string)
