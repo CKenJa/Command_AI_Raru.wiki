@@ -7,7 +7,7 @@
   - activation(string) どの活性化関数を使うか
 - learning
   - id(string) バッチ学習か、ミニバッチ学習か、オンライン学習か
-  - value ミニバッチ学習ならデータをいくつ使うか
+  - size ミニバッチ学習で使うバッチのサイズ。でかくし過ぎると1tickに処理しきれなくなると考えられる
 
 # 例
 - NBT Format
