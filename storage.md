@@ -13,4 +13,4 @@
   - node
     - matrix(FPA list) ../layer/inputより
   - matrix
-    - output.fpa 行列の積
+    - output(FPA) 行列の積
