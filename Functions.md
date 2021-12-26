@@ -1,12 +1,16 @@
 # calc
 単純にモデルを関数みたいに使うやつ。
 ## input
-storage ckenja.ai_raru:calc input.model 重みとかデータぶち込んだモデル
-storage ckenja.ai_raru:calc input.matrix インプットするデータ配列
-storage ckenja.ai_raru:calc input.config どの手法を使うか設定する。Formatは後述
+- storage ckenja.ai_raru:calc input.model
+重みとかデータぶち込んだモデル
+- storage ckenja.ai_raru:calc input.matrix
+インプットするデータ配列
+- storage ckenja.ai_raru:calc input.config
+どの手法を使うか設定する。Formatは後述
 
 ## output
-storage ckenja.ai_raru:calc output.matrix 結果のデータ配列。FPA listなので各自変換のこと。
+- storage ckenja.ai_raru:calc output.matrix
+結果のデータ配列。FPA listなので各自変換のこと。
 
 ## config format
 - learning
