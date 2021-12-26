@@ -1,0 +1,16 @@
+# calc
+- ckenja.ai_raru:calc/
+  - input.
+    - model
+    - matrix
+  - output
+    - matrix
+- ckenja.ai_raru.__temp__:calc/
+  - module/ 未使用
+  - layer/
+    - input(FPA list)
+    - output(FPA list)
+  - node/
+    - matrix(FPA list) ../layer/inputより
+  - matrix/
+    - output.fpa 行列の積
