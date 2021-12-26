@@ -1,10 +1,10 @@
 # calc
 - ckenja.ai_raru:calc/
   - input.
-    - model
-    - matrix
+    - model(Model Format)
+    - matrix(FPA list)
   - output
-    - matrix
+    - matrix(FPA list)
 - ckenja.ai_raru.__temp__:calc/
   - module/ 未使用
   - layer/
