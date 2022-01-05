@@ -4,7 +4,8 @@
     - node(compound list)
       - weight(FPA list)
       - bias(FPA)
-  - activation(string) どの活性化関数を使うか
+  - activation
+    - id(string) どの活性化関数を使うか
 
 # 例
 - NBT Format
