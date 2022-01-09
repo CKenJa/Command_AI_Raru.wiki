@@ -16,4 +16,8 @@
 - learning
   - id(string) バッチ学習か、ミニバッチ学習か、オンライン学習か
   - size ミニバッチ学習で使うバッチのサイズ。でかくし過ぎると1tickに処理しきれなくなると考えられる
+
+# learn
+
+## config format
 - evaluate(string) 評価関数。有効なのは現在二乗和誤差(SSR)のみ
