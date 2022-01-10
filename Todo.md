@@ -6,7 +6,7 @@
 - softmax関数
 - ln(自然対数)関数
 - 交差エントロピー誤差(教師データが0なら0)
-- 誤差逆伝播による学習
+- 誤差逆伝播による学習(三角関数あたりでテスト)
 - Adam
 - ブロックIDのスコア・ブロック名(文字列)の相互変換(https://cloudwolfyt.github.io/pages/gens/block-id.html)
 - block2vec(one-hot表現は概念的で実際に生成するのは面倒なのでブロックIDを扱う専用の関数を作る)
