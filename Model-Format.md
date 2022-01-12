@@ -1,15 +1,18 @@
 # 構造
+現時点ではリストの後ろが入力側な点に注意
 - module(compound list)
   - layer(compound list)
     - node(compound list)
-      - weight(FPA list)
-      - bias(FPA)
+      - affine
+        - weight(int list)
+        - bias(int)
+    - functions(string list) 層ごとに個別設定する処理(softmaxなど)
   - activation
     - id(string) どの活性化関数を使うか
 
 # 例
 - NBT Format
-`{module:[{activation:"relu",layer:[{node:[{weight:[FPA list],bias:FPA},{...}]},{...}]},{...}]}`
+`{module:[{activation:"relu",layer:[{node:[{affine:{weight:[int list],bias:int},{...}]},{...}]},{...}]}`
 
 - Path Format
-`module[0].layer[0].node[0].weight[0]`
+`module[0].layer[0].node[0].affine.weight[0]`
