@@ -4,8 +4,8 @@
   - layer(compound list)
     - node(compound list)
       - affine
-        - weight(int list)
-        - bias(int)
+        - weight(fixed list)
+        - bias(fixed)
     - functions(string list) 層ごとに個別設定する処理(softmaxなど)
   - activation
     - id(string) どの活性化関数を使うか
