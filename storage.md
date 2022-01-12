@@ -1,4 +1,5 @@
 # calc
+要更新
 - ckenja.ai_raru:calc/
   - input.
     - model(Model Format)
