@@ -1,9 +1,13 @@
 # 定義
 
-## minecraft floating point arithmetic
-"minecraft floating point arithmetic"における数値フォーマットを**FPA**型と呼ぶ。略してFPA。
+## 固定小数点数
+固定小数点数型をfixedと呼ぶ。なおintとして扱われる。
 
-また、FPA型を要素とする配列を**FPA list**とよぶ
+それのリストをfixed listと呼ぶ。なおint listとして扱われる
+
+小数点位置はscoreholder #const.scale ckenja.ai_raruで定義される。
+
+これに関する静的な定数は#const.scaleコメントをつけるので検索可能
 
 ## ニューラルネットワーク関連
 各ノードの重みやバイアス、どの活性化関数を使うかなどの設定をひとまとめにしたものをモデルと呼ぶ。
