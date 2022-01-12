@@ -12,7 +12,7 @@
 
 # 例
 - NBT Format
-`{module:[{activation:"relu",layer:[{node:[{affine:{weight:[int list],bias:int},{...}]},{...}]},{...}]}`
+`{module:[{activation:"relu",layer:[{node:[{affine:{weight:[int list],bias:int}},{...}]},{...}]},{...}]}`
 
 - Path Format
 `module[0].layer[0].node[0].affine.weight[0]`
