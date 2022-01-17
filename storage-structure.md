@@ -11,7 +11,7 @@ storageで頭爆発しないようにするメモ。必ずしも最新ではな�
 # neural_network
 - ckenja.ai_raru.__temp__:neural_network
   - model(Model Format) モデル(消しながらループする)
-  - config(Config Format) 実行時の設定(oo参照)
+  - config(Config Format) 実行時の設定([API]のneural_networkのconfig format参照)
 
 # forward
 - ckenja.ai_raru.__temp__:neural_network/node
