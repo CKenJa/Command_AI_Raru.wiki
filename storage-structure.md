@@ -1,6 +1,6 @@
 storageで頭爆発しないようにするメモ。必ずしも最新ではないので注意
 
-#predict
+# predict
 - ckenja.ai_raru.__temp__:predict
   - __input__　(消し飛ばさない)
     - model(Model Format)
