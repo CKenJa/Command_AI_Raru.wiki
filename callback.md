@@ -23,6 +23,7 @@ modelのnode.affine
 
 ## 誤差関数
 modelのmodule[-1].error_function{id:string}で指定できる
+モデルの最後で実行することを想定しており、1レイヤー分以上のデータを保持できない
 
 ### cross_entropy_error
 交差エントロピー誤差関数
